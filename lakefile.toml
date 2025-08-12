@@ -1,0 +1,14 @@
+name = "exe"
+version = "0.1.0"
+defaultTargets = ["exe"]
+
+[[lean_lib]]
+name = "Exe"
+
+[[lean_exe]]
+name = "exe"
+root = "Main"
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
